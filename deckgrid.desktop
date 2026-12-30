@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=DeckGrid
+GenericName=Steam Artwork Customizer
+Comment=Customize grid, hero, and logo artwork for non-Steam shortcuts
+Exec="/home/deck/Documents/Default Project/.venv/bin/python" "/home/deck/Documents/Default Project/run.py"
+Icon=/home/deck/Documents/Default Project/assets/deckgrid.png
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=true
